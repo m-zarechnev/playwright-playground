@@ -1,5 +1,7 @@
 class BasePage {
+  /** @param {import('@playwright/test').Page} page */
   constructor(page) {
+    /** @type {import('@playwright/test').Page} */
     this.page = page;
   }
 
