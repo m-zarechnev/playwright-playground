@@ -33,7 +33,7 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Run E2E suite
-        run: npm run test:e2e -- --workers=100%
+        run: npm run test:e2e -- --workers=1
 
       - name: Upload Playwright report on failure
         if: failure()
