@@ -1,0 +1,11 @@
+- Use grill-With-Docs skill when working in the test directory.
+- Do not modify application code unless explicitly requested.
+- Prefer small incremental changes.
+- Run the relevant test after each implementation step.
+- Prefer Playwright user-facing locators.
+- Avoid fixed timeouts when possible.
+- Keep tests independent.
+- Do not add abstractions unless reuse justifies them. //переделать
+- Before changing project structure, explain why.
+- Use the existing package manager and scripts defined by the project.
+- Add new tests to the spec of scenarios

@@ -1,0 +1,18 @@
+{
+  "name": "automation-exercise-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright API and UI end-to-end tests for Automation Exercise",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:e2e": "playwright test --project=e2e-chromium",
+    "test:headed": "playwright test --project=e2e-chromium --headed",
+    "test:debug": "playwright test --project=e2e-chromium --debug",
+    "report": "playwright show-report",
+    "check": "playwright test --list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1"
+  }
+}

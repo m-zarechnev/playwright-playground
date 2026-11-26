@@ -1,0 +1,3 @@
+interface:
+  display_name: "Run E2e Tests"
+  short_description: "Run and diagnose the Chromium E2E suite"
